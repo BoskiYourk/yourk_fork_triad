@@ -1,0 +1,106 @@
+﻿- type: entity
+  abstract: true
+  parent: BaseItem
+  id: BasePlasmaCartridge
+  components:
+  - type: Battery
+    pricePerJoule: 0.15
+    maxCharge: 750
+    startingCharge: 750
+  - type: MagazineVisuals
+    magState: mag
+    steps: 7
+    zeroVisible: false
+  - type: Appearance
+
+# Carbine
+
+- type: entity
+  parent: BasePlasmaCartridge
+  id: PlasmaCartridgeCarbine
+  name: carbine plasma cartridge
+  description: A cartridge for plasma-based weaponry. When powered, it refills the cartridge with plasma.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Ammunition/Magazines/Plasma_Cartridges/Carbine/basic.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-unshaded-6
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: ProjectileBatteryAmmoProvider
+    proto: BulletPlasmaLight
+    fireCost: 16.5
+  - type: Tag
+    tags:
+    - PlasmaCartridgeCarbine
+
+- type: entity
+  parent: BasePlasmaCartridge
+  id: PlasmaCartridgeCarbineUnstable
+  name: unstable carbine plasma cartridge
+  description: A cartridge for plasma-based weaponry. When powered, it refills the cartridge with plasma.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Ammunition/Magazines/Plasma_Cartridges/Carbine/unstable.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-unshaded-6
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: ProjectileBatteryAmmoProvider
+    proto: BulletPlasmaLighterBarrage
+    fireCost: 30
+  - type: Tag
+    tags:
+    - PlasmaCartridgeCarbine
+
+# Magnum
+
+- type: entity
+  parent: BasePlasmaCartridge
+  id: PlasmaCartridgeMagnum
+  name: magnum plasma cartridge
+  description: A cartridge for plasma-based weaponry. When powered, it refills the cartridge with plasma.
+  components:
+  - type: Item
+    size: Tiny
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Ammunition/Magazines/Plasma_Cartridges/Magnum/basic.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-unshaded-6
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: ProjectileBatteryAmmoProvider
+    proto: BulletPlasmaMedium
+    fireCost: 62.5
+  - type: Tag
+    tags:
+    - PlasmaCartridgeMagnum
+
+- type: entity
+  parent: BasePlasmaCartridge
+  id: PlasmaCartridgeMagnumUnstable
+  name: unstable magnum plasma cartridge
+  description: A cartridge for plasma-based weaponry. When powered, it refills the cartridge with plasma.
+  components:
+  - type: Item
+    size: Tiny
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Ammunition/Magazines/Plasma_Cartridges/Magnum/unstable.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-unshaded-6
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: ProjectileBatteryAmmoProvider
+    proto: BulletPlasmaPierce
+    fireCost: 62.5
+  - type: Tag
+    tags:
+    - PlasmaCartridgeMagnum

@@ -1,0 +1,145 @@
+﻿- type: entity
+  id: BulletPlasmaLight
+  parent: BulletPlasma
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Projectiles/plasma_projectiles.rsi
+    layers:
+    - state: light
+      shader: unshaded
+  - type: PointLight
+    enabled: true
+    color: "#d48849"
+  - type: Projectile
+    impactEffect: BulletImpactEffectOrangeDisabler
+    damage:
+      types:
+        Heat: 17
+        Caustic: 3
+
+- type: entity
+  id: BulletPlasmaMedium
+  parent: BulletPlasmaHeavy
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Projectiles/plasma_projectiles.rsi
+    layers:
+    - state: medium
+      shader: unshaded
+  - type: PointLight
+    enabled: true
+    color: "#d48849"
+  - type: Projectile
+    impactEffect: BulletImpactEffectOrangeDisabler
+    damage:
+      types:
+        Heat: 30
+        Caustic: 5
+
+# Unstable Projectiles
+# Carbine plasma barrage
+
+- type: entity
+  id: BulletPlasmaLighter
+  parent: BulletPlasmaLight
+  categories: [ HideSpawnMenu ]
+  - type: Projectile
+    impactEffect: BulletImpactEffectOrangeDisabler
+    damage:
+      types:
+        Heat: 13
+        Caustic: 2
+
+- type: entity
+  id: BulletPlasmaLighterBarrage
+  parent: BulletPlasmaLighter
+  categories: [ HideSpawnMenu ]
+  - type: ProjectileSpread
+    proto: BulletPlasmaLighter
+    count: 2
+    spread: 12.5
+
+# Magnum window piercer
+
+- type: entity
+  id: BulletPlasmaPierce
+  parent: BulletPlasmaHeavy
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Projectiles/plasma_projectiles.rsi
+    layers:
+    - state: pierce
+      shader: unshaded
+  - type: PointLight
+    enabled: true
+    color: "#d48849"
+  - type: Projectile
+    impactEffect: BulletImpactEffectOrangeDisabler
+    damage:
+      types:
+        Heat: 25
+        Caustic: 5
+  - type: Fixtures
+    fixtures:
+      projectile:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.1,-0.1,0.1,0.1"
+        hard: false
+        mask:
+        - Opaque
+
+# Rifle shrapnel burst
+
+- type: entity
+  id: BulletPlasmaBurst
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Projectiles/plasma_projectiles.rsi
+    layers:
+    - state: heavy
+      shader: unshaded
+  - type: PointLight
+    enabled: true
+    color: "#d48849"
+  - type: Projectile
+    impactEffect: BulletImpactEffectOrangeDisabler
+    damage:
+      types:
+        Heat: 30
+        Caustic: 5
+  - type: ProjectileGrenade
+    fillPrototype: PlasmaCluster
+    capacity: 6
+  - type: TriggerOnCollide
+    fixtureID: projectile
+
+- type: entity
+  parent: BaseBullet
+  id: PlasmaCluster
+  name: fragment (plasma)
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Projectiles/plasma_projectiles.rsi
+    layers:
+    - state: light
+      shader: unshaded
+  - type: PointLight
+    enabled: true
+    color: "#d48849"
+  - type: Projectile
+    impactEffect: BulletImpactEffectOrangeDisabler
+    deleteOnCollide: false
+    damage:
+      types:
+        Heat: 4
+        Caustic: 2
+    armorPenetration: -0.1
+  - type: TimedDespawn
+    lifetime: 0.1
