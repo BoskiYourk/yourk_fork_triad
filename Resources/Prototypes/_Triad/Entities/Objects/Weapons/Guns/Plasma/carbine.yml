@@ -1,0 +1,86 @@
+﻿- type: entity
+  parent: WeaponPlasmaBase
+  id: WeaponPlasmaCarbine
+  name: plasma carbine
+  description: An energy weapon that uses specialized power magazines to fire dense laser bullets.
+  components:
+  - type: Item
+    size: Large
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_icon.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-3
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: mag-unshaded-3
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: Clothing
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_player_32x.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: Gun
+    minAngle: 21
+    maxAngle: 32
+    selectedMode: FullAuto
+    fireRate: 9
+    projectileSpeed: 35
+    availableModes:
+    - FullAuto
+    - SemiAuto
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/taser2.ogg
+  - type: Wieldable
+    unwieldOnUse: false
+  - type: GunWieldBonus
+    minAngle: -19
+    maxAngle: -16
+  - type: MagazineAmmoProvider
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        startingItem: PlasmaCartridgeCarbine
+        insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
+        priority: 1
+        whitelist:
+          tags:
+          - PlasmaCartridgeCarbine
+        whitelistFailPopup: gun-magazine-whitelist-fail
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot
+
+- type: entity
+  parent: WeaponPlasmaCarbine
+  id: WeaponPlasmaCarbineUpgradedRecharging
+  name: plasma carbine
+  suffix: upgraded, recharger
+  description: An energy weapon that uses specialized power magazines to fire dense laser bullets.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_icon_recharger.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: empty
+      map: ["enum.PowerChargerVisualLayers.Base"]
+    - state: mag-3
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: mag-unshaded-3
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+    - state: light-off
+      map: ["enum.PowerChargerVisualLayers.Light"]
+      shader: unshaded
+  - type: Charger
+    chargeRate: 50
+    slotId: gun_magazine
+    portable: true
+  - type: ApcPowerReceiver
+    needsPower: false
+    powerLoad: 0
+  - type: PowerChargerVisuals

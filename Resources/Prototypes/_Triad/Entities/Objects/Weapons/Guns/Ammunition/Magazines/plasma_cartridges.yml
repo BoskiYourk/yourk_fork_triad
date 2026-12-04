@@ -51,7 +51,7 @@
       map: ["enum.GunVisualLayers.MagUnshaded"]
       shader: unshaded
   - type: ProjectileBatteryAmmoProvider
-    proto: BulletPlasmaLighterBarrage
+    proto: BulletPlasmaLightBarrage
     fireCost: 30
   - type: Tag
     tags:
@@ -76,7 +76,7 @@
       map: ["enum.GunVisualLayers.MagUnshaded"]
       shader: unshaded
   - type: ProjectileBatteryAmmoProvider
-    proto: BulletPlasmaMedium
+    proto: BulletPlasmaMediumTriad
     fireCost: 62.5
   - type: Tag
     tags:

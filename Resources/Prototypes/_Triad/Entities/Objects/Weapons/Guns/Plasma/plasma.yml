@@ -1,0 +1,17 @@
+﻿- type: entity
+  abstract: true
+  parent: BaseItem
+  id: WeaponPlasmaBase
+  components:
+  - type: AmmoCounter
+  - type: Appearance
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot
+  - type: MagazineVisuals
+    magState: mag
+    steps: 4
+    zeroVisible: true
+  - type: MagazineAmmoProvider
+  - type: StaticPrice
+    price: 500
