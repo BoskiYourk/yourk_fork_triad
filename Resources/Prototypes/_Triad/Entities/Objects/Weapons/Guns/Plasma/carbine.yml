@@ -6,6 +6,7 @@
   components:
   - type: Item
     size: Large
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_player_32x.rsi
   - type: Sprite
     sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_icon.rsi
     layers:
@@ -94,6 +95,7 @@
   components:
   - type: Item
     size: Large
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_player_32x.rsi
   - type: Sprite
     sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_icon.rsi
     layers:
