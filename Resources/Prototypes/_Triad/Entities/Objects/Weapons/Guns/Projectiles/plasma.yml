@@ -39,7 +39,7 @@
         Heat: 5
         Caustic: 5
         Structural: 35
-    color: "#83322f"
+    color: "#fffff0"
     duration: 17
     armorPenetration: 0.65
     addStacks: 2
@@ -47,9 +47,32 @@
       components:
       - HumanoidAppearance
       - PlasmaBurnEligible
-  - type: Tracer # Mono
+  - type: Tracer
     color: "#20073a"
     length: 3
+
+- type: entity
+  id: BulletImpactEffectPlasma
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 0.2
+  - type: Sprite
+    drawdepth: Effects
+    layers:
+    - shader: unshaded
+      map: ["enum.EffectLayers.Unshaded"]
+      sprite: _Triad/Objects/Weapons/Guns/Projectiles/plasma_projectiles.rsi
+      state: impact
+  - type: PointLight
+    enabled: true
+    color: "#d48849"
+    radius: 2
+    energy: 2
+  - type: EffectVisuals
+  - type: Tag
+    tags:
+    - HideContextMenu
 
 - type: entity
   parent: BaseBulletPlasma
@@ -68,7 +91,7 @@
     radius: 2
     energy: 2
   - type: Projectile
-    impactEffect: BulletImpactEffectOrangeDisabler
+    impactEffect: BulletImpactEffectPlasma
     damage:
       types:
         Heat: 17
@@ -89,7 +112,7 @@
     enabled: true
     color: "#d48849"
   - type: Projectile
-    impactEffect: BulletImpactEffectOrangeDisabler
+    impactEffect: BulletImpactEffectPlasma
     damage:
       types:
         Heat: 30
@@ -104,7 +127,7 @@
   name: lighter plasma bolt
   components:
   - type: Projectile
-    impactEffect: BulletImpactEffectOrangeDisabler
+    impactEffect: BulletImpactEffectPlasma
     damage:
       types:
         Heat: 12
@@ -136,7 +159,7 @@
     enabled: true
     color: "#d48849"
   - type: Projectile
-    impactEffect: BulletImpactEffectOrangeDisabler
+    impactEffect: BulletImpactEffectPlasma
     damage:
       types:
         Heat: 20

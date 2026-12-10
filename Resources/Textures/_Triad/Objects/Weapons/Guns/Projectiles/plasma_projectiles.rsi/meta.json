@@ -11,6 +11,18 @@
       "name": "heavy"
     },
     {
+      "name": "impact",
+      "delays":
+      [
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ]
+      ]
+    },
+    {
       "name": "light"
     },
     {
