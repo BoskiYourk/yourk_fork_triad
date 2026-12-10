@@ -18,7 +18,7 @@
 - type: entity
   parent: BasePlasmaCartridge
   id: PlasmaCartridgeCarbine
-  name: carbine plasma cartridge
+  name: plasma carbine cartridge
   description: A cartridge for plasma-based weaponry. When powered, it refills the cartridge with plasma.
   components:
   - type: Sprite
@@ -39,7 +39,7 @@
 - type: entity
   parent: BasePlasmaCartridge
   id: PlasmaCartridgeCarbineUnstable
-  name: unstable carbine plasma cartridge
+  name: unstable plasma carbine cartridge
   description: A cartridge for plasma-based weaponry. When powered, it refills the cartridge with plasma.
   components:
   - type: Sprite
@@ -62,7 +62,7 @@
 - type: entity
   parent: BasePlasmaCartridge
   id: PlasmaCartridgeMagnum
-  name: magnum plasma cartridge
+  name: plasma magnum cartridge
   description: A cartridge for plasma-based weaponry. When powered, it refills the cartridge with plasma.
   components:
   - type: Item
@@ -85,7 +85,7 @@
 - type: entity
   parent: BasePlasmaCartridge
   id: PlasmaCartridgeMagnumUnstable
-  name: unstable magnum plasma cartridge
+  name: unstable plasma magnum cartridge
   description: A cartridge for plasma-based weaponry. When powered, it refills the cartridge with plasma.
   components:
   - type: Item
