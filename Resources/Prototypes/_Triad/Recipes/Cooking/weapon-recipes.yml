@@ -1,0 +1,23 @@
+﻿- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaMagnumUpgradedRecharging
+  name: recharging plasma magnum
+  result: WeaponPlasmaMagnumUpgradedRecharging
+  time: 5
+  group: Armory
+  solids:
+    WeaponPlasmaMagnum: 1
+    UpgradeKitMagnumRecharger: 1
+    PortableRecharger: 1
+  recipeType: ArmoryAssembler
+
+- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaMagnumUpgradedBayonet
+  name: bayonet plasma magnum
+  result: WeaponPlasmaMagnumUpgradedBayonet
+  time: 5
+  group: Armory
+  solids:
+    WeaponPlasmaMagnum: 1
+    UpgradeKitMagnumBayonet: 1
+    EnergyDaggerLoud: 1
+  recipeType: ArmoryAssembler

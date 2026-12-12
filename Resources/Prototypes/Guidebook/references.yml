@@ -37,6 +37,7 @@
   - OtherRecipes
   - MedicinalRecipes
   - SecretRecipes
+  - ArmoryRecipes # Triad: adds armory upgrader recipes to the guidebook
 
 - type: guideEntry
   id: PizzaRecipes

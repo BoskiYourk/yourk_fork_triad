@@ -1,0 +1,5 @@
+﻿- type: guideEntry
+  id: ArmoryRecipes
+  name: guide-entry-armory-recipes
+  text: "/ServerInfo/_Triad/Guidebook/Service/ArmoryRecipes.xml"
+  filterEnabled: True
