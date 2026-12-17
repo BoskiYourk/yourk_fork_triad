@@ -25,7 +25,7 @@
       collection: LasersDrop
 
 - type: entity
-  parent: WeaponPlasmaBase
+  parent: [WeaponPlasmaBase, BaseFactionGearTDFT2, BaseShipContrabandPermittableTdf]
   id: WeaponPlasmaPeashooter
   name: MSO PSHTR PSTL-R
   description: A burst-fire plasma-spewing sidearm capable of self internal plasma production; it's created from MSO brand schematics purchased by the TDF for military use.
