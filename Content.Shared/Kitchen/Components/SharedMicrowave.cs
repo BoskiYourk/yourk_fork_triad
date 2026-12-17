@@ -84,7 +84,7 @@ namespace Content.Shared.Kitchen.Components
         ElectricRangeKey, // Frontier
         AssemblerKey, // Frontier
         MedicalAssemblerKey, // Frontier
-        ArmoryAssemblerKey, // Triad
+        ModificationStationKey, // Triad
     }
 
 }

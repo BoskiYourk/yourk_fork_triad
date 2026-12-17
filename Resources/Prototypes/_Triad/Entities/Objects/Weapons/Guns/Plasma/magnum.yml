@@ -1,8 +1,8 @@
 ﻿- type: entity
   parent: WeaponPlasmaBase
   id: WeaponPlasmaMagnum
-  name: plasma magnum
-  description: An energy weapon that uses specialized power magazines to fire dense laser bullets.
+  name: MSO-PD BDSS
+  description: A heavy-hitting plasma-spewing magnum created from MSO brand schematics purchased by the TFA for civilian use.
   components:
   - type: Sprite
     sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_icon.rsi
@@ -32,7 +32,7 @@
     fireRate: 1.5
     projectileSpeed: 35
     soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/taser2.ogg
+      path: /Audio/Weapons/Guns/Gunshots/laser_cannon.ogg
   - type: MagazineAmmoProvider
   - type: ItemSlots
     slots:
@@ -51,10 +51,10 @@
 
 - type: entity
   parent: WeaponPlasmaMagnum
-  id: WeaponPlasmaMagnumUpgradedRecharging
-  name: plasma magnum
-  suffix: upgraded, recharger
-  description: An energy weapon that uses specialized power magazines to fire dense laser bullets.
+  id: WeaponPlasmaMagnumUpgradedRecharger
+  name: MSO-PD BDSS MDF-R
+  suffix: recharger
+  description: A heavy-hitting plasma-spewing magnum created from MSO brand schematics purchased by the TFA for civilian use. This one has been modified with parts from a portable recharger, allowing it to recharge the cartridge inserted into it.
   components:
   - type: Sprite
     sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_icon_recharger.rsi
@@ -83,9 +83,9 @@
 - type: entity
   parent: [WeaponPlasmaMagnum, BaseMeleeWeaponEnergy]
   id: WeaponPlasmaMagnumUpgradedBayonet
-  name: plasma magnum
-  suffix: upgraded, bayonet
-  description: An energy weapon that uses specialized power magazines to fire dense laser bullets.
+  name: MSO-PD BDSS MDF-B
+  suffix: bayonet
+  description: A heavy-hitting plasma-spewing magnum created from MSO brand schematics purchased by the TFA for civilian use. This one has been modified with parts from an energy dagger, adding a plasma bayonet to the front of the gun.
   components:
   - type: Sprite
     sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_bayonet.rsi
@@ -103,13 +103,14 @@
       shader: unshaded
       map: [ "blade" ]
   - type: Clothing
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_player_32x.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_player_32x.rsi
   - type: Item
     size: Small
     shape:
     - 0,0,1,0
     - 0,1,0,1
     sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_bayonet.rsi
+  - type: MagazineAmmoProvider
   - type: ItemToggle
     soundActivate:
       path: /Audio/_Goobstation/Weapons/EswordWelder/on.ogg
@@ -156,3 +157,39 @@
   - type: EnergySword
     activatedColor: LightYellow
     colorOptions: []
+
+- type: entity
+  parent: WeaponPlasmaMagnumUpgradedBayonet
+  id: WeaponPlasmaMagnumUpgradedBayonetRecharger
+  name: MSO-PD BDSS MDF-BR
+  suffix: bayonet, recharger
+  description: A heavy-hitting plasma-spewing magnum created from MSO brand schematics purchased by the TFA for civilian use. This one has some how been modified to both have a bayonet on the front and recharge the inserted cartridge.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_bayonet_recharger.rsi
+    offset: 0.25,0
+    layers:
+    - state: base
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: empty
+      map: [ "enum.PowerChargerVisualLayers.Base" ]
+    - state: mag-3
+      map: [ "enum.GunVisualLayers.Mag" ]
+    - state: mag-unshaded-3
+      map: [ "enum.GunVisualLayers.MagUnshaded" ]
+      shader: unshaded
+    - state: bayonet
+      visible: false
+      shader: unshaded
+      map: [ "blade" ]
+    - state: light-off
+      map: ["enum.PowerChargerVisualLayers.Light"]
+      shader: unshaded
+  - type: Charger
+    chargeRate: 35
+    slotId: gun_magazine
+    portable: true
+  - type: ApcPowerReceiver
+    needsPower: false
+    powerLoad: 0
+  - type: PowerChargerVisuals

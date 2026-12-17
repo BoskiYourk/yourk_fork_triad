@@ -94,7 +94,7 @@
     impactEffect: BulletImpactEffectPlasma
     damage:
       types:
-        Heat: 17
+        Heat: 12
         Caustic: 3
 
 - type: entity
@@ -115,7 +115,7 @@
     impactEffect: BulletImpactEffectPlasma
     damage:
       types:
-        Heat: 30
+        Heat: 25
         Caustic: 5
 
 # Unstable Projectiles
@@ -130,7 +130,7 @@
     impactEffect: BulletImpactEffectPlasma
     damage:
       types:
-        Heat: 12
+        Heat: 7
         Caustic: 3
 
 - type: entity

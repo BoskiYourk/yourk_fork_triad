@@ -12,14 +12,16 @@
     steps: 7
     zeroVisible: false
   - type: Appearance
+  - type: EmpResistance
+    coefficient: 0
 
 # Carbine
 
 - type: entity
   parent: BasePlasmaCartridge
   id: PlasmaCartridgeCarbine
-  name: plasma carbine cartridge
-  description: A cartridge for plasma-based weaponry. When powered, it refills the cartridge with plasma.
+  name: MSO-PD HYPR cartridge
+  description: A plasma cartridge for the MSO-PD HYPR. When powered, it refills with plasma.
   components:
   - type: Sprite
     sprite: _Triad/Objects/Weapons/Guns/Ammunition/Magazines/Plasma_Cartridges/Carbine/basic.rsi
@@ -39,8 +41,8 @@
 - type: entity
   parent: BasePlasmaCartridge
   id: PlasmaCartridgeCarbineUnstable
-  name: unstable plasma carbine cartridge
-  description: A cartridge for plasma-based weaponry. When powered, it refills the cartridge with plasma.
+  name: MSO-PD HYPR unstable cartridge
+  description: A plasma cartridge for the MSO-PD HYPR. This one shoots forking plasma bolts.
   components:
   - type: Sprite
     sprite: _Triad/Objects/Weapons/Guns/Ammunition/Magazines/Plasma_Cartridges/Carbine/unstable.rsi
@@ -62,8 +64,8 @@
 - type: entity
   parent: BasePlasmaCartridge
   id: PlasmaCartridgeMagnum
-  name: plasma magnum cartridge
-  description: A cartridge for plasma-based weaponry. When powered, it refills the cartridge with plasma.
+  name: MSO-PD BDSS cartridge
+  description: A plasma cartridge for the MSO-PD BDSS. When Powered, it refills with plasma.
   components:
   - type: Item
     size: Tiny
@@ -85,8 +87,8 @@
 - type: entity
   parent: BasePlasmaCartridge
   id: PlasmaCartridgeMagnumUnstable
-  name: unstable plasma magnum cartridge
-  description: A cartridge for plasma-based weaponry. When powered, it refills the cartridge with plasma.
+  name: MSO-PD BDSS unstable cartridge
+  description: A plasma cartridge for the MSO-PD BDSS. This one shoots window-piercing plasma bolts.
   components:
   - type: Item
     size: Tiny

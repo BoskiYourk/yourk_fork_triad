@@ -1,3 +1,3 @@
-﻿assembler-menu-armory-title = Armory Assembler
+﻿assembler-menu-modification-title = Modification Station
 
-assembler-menu-armory-footer-flavor-left = What you have can never be good enough. Upgrade today!
+assembler-menu-modification-footer-flavor-left = What you have can never be good enough. Upgrade today!

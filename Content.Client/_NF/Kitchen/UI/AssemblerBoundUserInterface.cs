@@ -30,11 +30,11 @@ namespace Content.Client._NF.Kitchen.UI
                 _menuTitle = "assembler-menu-medical-title";
                 _leftFlavorText = "assembler-menu-medical-footer-flavor-left";
             }
-            // Triad: Adds Custom UI flavor text for the armory upgrader
-            if ((MicrowaveUiKey)uiKey == MicrowaveUiKey.ArmoryAssemblerKey)
+            // Triad: Adds Custom UI flavor text for the modification station
+            if ((MicrowaveUiKey)uiKey == MicrowaveUiKey.ModificationStationKey)
             {
-                _menuTitle = "assembler-menu-armory-title";
-                _leftFlavorText = "assembler-menu-armory-footer-flavor-left";
+                _menuTitle = "assembler-menu-modification-title";
+                _leftFlavorText = "assembler-menu-modification-footer-flavor-left";
             }
             // Triad End
             else

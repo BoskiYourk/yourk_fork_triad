@@ -1,23 +1,71 @@
 ﻿- type: microwaveMealRecipe
-  id: RecipeWeaponPlasmaMagnumUpgradedRecharging
+  id: RecipeWeaponPlasmaCarbineUpgradedRecharger
   name: recharging plasma magnum
-  result: WeaponPlasmaMagnumUpgradedRecharging
-  time: 5
+  result: WeaponPlasmaCarbineUpgradedRecharger
+  time: 20
+  group: Armory
+  solids:
+    WeaponPlasmaCarbine: 1
+    ModificationKitPlasmaRecharger: 1
+    PortableRecharger: 1
+  recipeType: ModificationStation
+
+- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaCarbineUpgradedOneHand
+  name: bayonet plasma magnum
+  result: WeaponPlasmaCarbineUpgradedOneHand
+  time: 20
+  group: Armory
+  solids:
+    WeaponPlasmaCarbine: 1
+    ModificationKitPlasmaUtility: 1
+    WeaponSubMachineGunAtreides: 1
+  recipeType: ModificationStation
+
+#- type: microwaveMealRecipe
+#  id: RecipeWeaponPlasmaCarbineUpgradedOneHandRecharger
+#  name: bayonet plasma magnum
+#  result: WeaponPlasmaCarbineUpgradedOneHandRecharger
+#  time: 20
+#  group: Armory
+#  solids:
+#    WeaponPlasmaCarbineUpgradedRecharger: 1
+#    WeaponPlasmaCarbineUpgradedOneHand: 1
+#    ModificationKitPlasmaSpecial: 1
+#  recipeType: ModificationStation
+
+- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaMagnumUpgradedRecharger
+  name: recharging plasma magnum
+  result: WeaponPlasmaMagnumUpgradedRecharger
+  time: 20
   group: Armory
   solids:
     WeaponPlasmaMagnum: 1
-    UpgradeKitMagnumRecharger: 1
+    ModificationKitPlasmaRecharger: 1
     PortableRecharger: 1
-  recipeType: ArmoryAssembler
+  recipeType: ModificationStation
 
 - type: microwaveMealRecipe
   id: RecipeWeaponPlasmaMagnumUpgradedBayonet
   name: bayonet plasma magnum
   result: WeaponPlasmaMagnumUpgradedBayonet
-  time: 5
+  time: 20
   group: Armory
   solids:
     WeaponPlasmaMagnum: 1
-    UpgradeKitMagnumBayonet: 1
+    ModificationKitPlasmaUtility: 1
     EnergyDaggerLoud: 1
-  recipeType: ArmoryAssembler
+  recipeType: ModificationStation
+
+#- type: microwaveMealRecipe
+#  id: RecipeWeaponPlasmaMagnumUpgradedBayonetRecharger
+#  name: bayonet plasma magnum
+#  result: WeaponPlasmaMagnumUpgradedBayonetRecharger
+#  time: 20
+#  group: Armory
+#  solids:
+#    WeaponPlasmaMagnumUpgradedRecharger: 1
+#    WeaponPlasmaMagnumUpgradedBayonet: 1
+#    ModificationKitPlasmaSpecial: 1
+#  recipeType: ModificationStation

@@ -1,52 +1,52 @@
 ﻿- type: entity
-  id: ArmoryAssembler
+  id: ModificationStation
   parent: [ BaseMachinePowered, ConstructibleMachine, KitchenAssembler ]
-  name: armory upgrader
-  description: Great for medicine, apparently. You don't know how it works.
+  name: modification station
+  description: The only thing you'll ever need to alter your equipment.
   components:
   - type: Microwave
     maxItemSize: Huge
     capacity: 3
-    validRecipeTypes: ArmoryAssembler
+    validRecipeTypes: ModificationStation
     beginCookingSound: /Audio/Machines/machine_switch.ogg
     foodDoneSound: /Audio/Effects/Shuttle/radar_ping.ogg
     loopingSound: /Audio/_NF/Machines/medical-assembler.ogg
-    key: ArmoryAssemblerKey
+    key: ModificationStationKey
   - type: GenericVisualizer
     visuals:
       enum.PowerDeviceVisuals.VisualState:
         enum.MicrowaveVisualizerLayers.Base:
-          Idle: { state: "mediwave-base" }
-          Broken: { state: "mediwave-base" }
-          Cooking: { state: "mediwave-base" }
+          Idle: { state: "base" }
+          Broken: { state: "base" }
+          Cooking: { state: "base" }
         enum.MicrowaveVisualizerLayers.BaseUnlit:
-          Idle: { state: "mediwave-off-unlit" }
-          Broken: { state: "mediwave-off-unlit" }
-          Cooking: { state: "mediwave-on-unlit" }
+          Idle: { state: "off-unlit" }
+          Broken: { state: "off-unlit" }
+          Cooking: { state: "on-unlit" }
       enum.PowerDeviceVisuals.Powered:
         enum.MicrowaveVisualizerLayers.BaseUnlit:
           True: { visible: true }
           False: { visible: false }
   - type: Sprite
-    sprite: _NF/Structures/Machines/medical_assembler.rsi
+    sprite: _Triad/Structure/Machines/modification_station.rsi
     offset: 0,0
     snapCardinals: true
     layers:
-    - state: mediwave-base
+    - state: base
       map: ["enum.MicrowaveVisualizerLayers.Base"]
-    - state: mediwave-off-unlit
+    - state: off-unlit
       shader: unshaded
       map: ["enum.MicrowaveVisualizerLayers.BaseUnlit"]
       visible: false
   - type: ApcPowerReceiver
     powerLoad: 500
   - type: Machine
-    board: MedicalAssemblerMachineCircuitboard
+    board: ModificationStationMachineCircuitboard
   - type: ActivatableUI
-    key: enum.MicrowaveUiKey.ArmoryAssemblerKey
+    key: enum.MicrowaveUiKey.ModificationStationKey
   - type: UserInterface
     interfaces:
-      enum.MicrowaveUiKey.ArmoryAssemblerKey:
+      enum.MicrowaveUiKey.ModificationStationKey:
         type: AssemblerBoundUserInterface
   - type: ContainerContainer # Redefined due to inheritance order
     containers:
