@@ -1,6 +1,6 @@
 ﻿- type: entity
+  parent: [BaseMachinePowered, ConstructibleMachine, KitchenAssembler]
   id: ModificationStation
-  parent: [ BaseMachinePowered, ConstructibleMachine, KitchenAssembler ]
   name: modification station
   description: The only thing you'll ever need to alter your equipment.
   components:

@@ -28,3 +28,4 @@ guide-entry-tdf-sop-coc = V. Chain of Command
 guide-entry-tdf-sop-command-authority = VI. Command Authority
 
 guide-entry-modificationstation-recipes = Equipment Modifications
+guidebook-food-processing-type-modification-station = assemble
