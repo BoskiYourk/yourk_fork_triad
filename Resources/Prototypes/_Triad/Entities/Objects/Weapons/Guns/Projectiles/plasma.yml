@@ -115,7 +115,7 @@
     impactEffect: BulletImpactEffectPlasma
     damage:
       types:
-        Heat: 25
+        Heat: 30
         Caustic: 5
 
 # Unstable Projectiles
