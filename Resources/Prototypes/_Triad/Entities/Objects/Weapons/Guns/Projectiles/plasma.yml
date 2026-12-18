@@ -170,7 +170,7 @@
   - type: ProjectileSpread
     proto: BaseBulletPlasmaLightBarrage
     count: 2
-    spread: 12.5
+    spread: 15
 
 - type: entity
   parent: BulletPlasmaMediumTriad
