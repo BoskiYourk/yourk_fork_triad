@@ -60,6 +60,8 @@
     shotsPerBurst: 3
     burstCooldown: .5
     selectedMode: Burst
+    availableModes:
+    - Burst
     minAngle: 3
     maxAngle: 10
     projectileSpeed: 35
