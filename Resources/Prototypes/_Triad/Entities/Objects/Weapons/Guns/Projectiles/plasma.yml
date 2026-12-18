@@ -96,6 +96,20 @@
       types:
         Heat: 12
         Caustic: 3
+  - type: AddPlasmaBurningOnHit
+    damage:
+      types:
+        Heat: 4
+        Caustic: 3
+        Structural: 15
+    color: "#fffff0"
+    duration: 10
+    armorPenetration: 0.65
+    addStacks: 2
+    whitelist:
+      components:
+      - HumanoidAppearance
+      - PlasmaBurnEligible
 
 - type: entity
   parent: BaseBulletPlasma
@@ -115,8 +129,22 @@
     impactEffect: BulletImpactEffectPlasma
     damage:
       types:
-        Heat: 30
+        Heat: 25
+        Caustic: 10
+  - type: AddPlasmaBurningOnHit
+    damage:
+      types:
+        Heat: 6
         Caustic: 5
+        Structural: 35
+    color: "#fffff0"
+    duration: 17
+    armorPenetration: 0.65
+    addStacks: 2
+    whitelist:
+      components:
+      - HumanoidAppearance
+      - PlasmaBurnEligible
 
 # Unstable Projectiles
 
@@ -145,7 +173,7 @@
     spread: 12.5
 
 - type: entity
-  parent: BaseBulletPlasma
+  parent: BulletPlasmaMediumTriad
   id: BulletPlasmaPierce
   categories: [ HideSpawnMenu ]
   name: piercing plasma bolt
@@ -162,8 +190,22 @@
     impactEffect: BulletImpactEffectPlasma
     damage:
       types:
-        Heat: 20
-        Caustic: 5
+        Heat: 17
+        Caustic: 8
+  - type: AddPlasmaBurningOnHit
+    damage:
+      types:
+        Heat: 4
+        Caustic: 3
+        Structural: 35
+    color: "#fffff0"
+    duration: 17
+    armorPenetration: 0.65
+    addStacks: 2
+    whitelist:
+      components:
+      - HumanoidAppearance
+      - PlasmaBurnEligible
   - type: Fixtures
     fixtures:
       projectile:
