@@ -1,6 +1,6 @@
 ﻿- type: technology
   id: MercArmementPlasma
-  name: research-technology-merc-armement-plasma-weaponry
+  name: research-technology-merc-armament-plasma-weaponry
   entityIcon: WeaponPlasmaCarbine
   discipline: Arsenal
   tier: 2
@@ -14,7 +14,7 @@
 
 - type: technology
   id: MercArmementPlasmaUnstable
-  name: research-technology-merc-armement-plasma-unstable
+  name: research-technology-merc-armament-plasma-unstable
   entityIcon: PlasmaCartridgeCarbineUnstable
   discipline: Arsenal
   tier: 2
@@ -28,7 +28,7 @@
 
 - type: technology
   id: MercArmementPlasmaUprades
-  name: research-technology-merc-armement-plasma-upgrades
+  name: research-technology-merc-armament-plasma-upgrades
   entityIcon: ModificationKitPlasmaRecharger
   discipline: Arsenal
   tier: 3
