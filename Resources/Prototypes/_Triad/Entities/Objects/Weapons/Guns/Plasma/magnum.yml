@@ -114,10 +114,10 @@
   - type: ItemToggle
     soundActivate:
       path: /Audio/_Goobstation/Weapons/EswordWelder/on.ogg
-      volume: -5
     soundDeactivate:
       path: /Audio/_Goobstation/Weapons/EswordWelder/off.ogg
-      volume: -5
+    activeSound:
+      path: /Audio/_Goobstation/Weapons/EswordWelder/hum.ogg
   - type: ItemToggleSize
     activatedSize: Large
     activatedShape:
@@ -135,17 +135,17 @@
       path: /Audio/_Goobstation/Weapons/EswordWelder/eblade1.ogg
       params:
         variation: 0.250
-        volume: -5
+        volume: -3
     activatedSoundOnHitNoDamage:
       path: /Audio/_Goobstation/Weapons/EswordWelder/eblade1.ogg
       params:
         variation: 0.250
-        volume: -5
+        volume: -3
     activatedSoundOnSwing:
       path: /Audio/_Goobstation/Weapons/EswordWelder/swing.ogg
       params:
         variation: 0.125
-        volume: -5
+        volume: -3
     activatedDamage:
       types:
         Slash: 10
