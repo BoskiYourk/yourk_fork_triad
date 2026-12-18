@@ -116,8 +116,11 @@
       path: /Audio/_Goobstation/Weapons/EswordWelder/on.ogg
     soundDeactivate:
       path: /Audio/_Goobstation/Weapons/EswordWelder/off.ogg
+  - type: ItemToggleActiveSound
     activeSound:
       path: /Audio/_Goobstation/Weapons/EswordWelder/hum.ogg
+      params:
+        volume: -5
   - type: ItemToggleSize
     activatedSize: Large
     activatedShape:
