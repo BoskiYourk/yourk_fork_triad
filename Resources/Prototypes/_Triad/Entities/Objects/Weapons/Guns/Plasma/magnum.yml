@@ -77,7 +77,7 @@
     portable: true
   - type: ApcPowerReceiver
     needsPower: false
-    powerLoad: 0
+    powerLoad: 1
   - type: PowerChargerVisuals
 
 - type: entity
@@ -194,5 +194,5 @@
     portable: true
   - type: ApcPowerReceiver
     needsPower: false
-    powerLoad: 0
+    powerLoad: 1
   - type: PowerChargerVisuals
