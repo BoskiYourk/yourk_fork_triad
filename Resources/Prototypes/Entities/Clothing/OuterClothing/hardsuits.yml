@@ -831,8 +831,9 @@
       head: ClothingHeadHelmetHardsuitSyndieCommander
       helmetcover: ClothingHeadHelmetCoverBlock
       #helmetattachment: ClothingHeadHelmetAttachmentBlock Triad: Removed helmet attachment slot, since it's not used by anything.
-  - type: StaminaDamageResistance # Mono - Stamres
-    coefficient: 0.3
+  - type: StaminaDamageResistance
+    coefficient: 0.4
+# Triad End
 
 #Cybersun Juggernaut Hardsuit
 - type: entity
