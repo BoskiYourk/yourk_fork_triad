@@ -42,7 +42,6 @@
       - MeleeWeapon
       - Blocking
       - WeaponCaseInsertable
-      - Battery # Triad: Adds plasma cartridges to gun and ammo cases
       tags:
       - Cartridge
   - type: Dumpable #Mono start
