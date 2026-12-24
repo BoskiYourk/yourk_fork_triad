@@ -7140,3 +7140,20 @@ Entries:
   id: 2814
   time: '2026-12-23T23:21:54.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/924
+- author: TheRealMasterChief117
+  changes:
+    - type: Fix
+      message: Fixed TDF loadouts being broken
+    - type: Fix
+      message: >-
+        Fixed radiation suit hoods deleting on save! For some reason it was
+        migrating to null
+    - type: Fix
+      message: >-
+        Fixed some roles not being able to select armbands/strobe IFFs in their
+        loadouts
+    - type: Fix
+      message: Fixed deaddrop notes being saveable
+  id: 2815
+  time: '2026-12-24T15:22:16.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/979
