@@ -322,7 +322,7 @@
             max: 4
       - !type:DoActsBehavior
         acts: ["Destruction"]
-# Triad: Removes the redifined storage component from unique shelves since it's now defined by ShelfBase
+# Triad: Removes the redifined storage component from unique shelves since they're all now defined by ShelfBase
 #  - type: Storage
 #    grid:
 #    - 0,0,5,1
@@ -378,7 +378,7 @@
             max: 2
       - !type:DoActsBehavior
         acts: ["Destruction"]
-# Triad: Removes the redifined storage component from unique shelves since it's now defined by ShelfBase
+# Triad: Removes the redifined storage component from unique shelves since they're all now defined by ShelfBase
 #  - type: Storage
 #    grid:
 #    - 0,0,5,1
@@ -452,7 +452,7 @@
             max: 1
       - !type:DoActsBehavior
         acts: ["Destruction"]
-# Triad: Removes the redifined storage component from unique shelves since it's now defined by ShelfBase
+# Triad: Removes the redifined storage component from unique shelves since they're all now defined by ShelfBase
 #  - type: Storage
 #    grid:
 #    - 0,0,5,1
