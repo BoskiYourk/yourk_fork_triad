@@ -1,6 +1,7 @@
 
 - type: entity
   parent: WallWeaponCapacitorRecharger
+  id: WallWeaponCapacitorRechargerOmnidirectional
   #Triad Start: Updated the name and description of the wall recharger and hid it from the spawn menu so it's not used over the new one
   categories: [HideSpawnMenu]
   name: old wall recharger
