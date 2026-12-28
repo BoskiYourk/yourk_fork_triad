@@ -327,8 +327,8 @@
 #    grid:
 #    - 0,0,5,1
 #    - 0,3,5,4
+#    maxItemSize: Normal
 # Triad End
-    maxItemSize: Normal
     # whitelist: # Frontier
     #   tags: # Frontier
     #     - DrinkGlass # Frontier
@@ -383,8 +383,8 @@
 #    grid:
 #    - 0,0,5,1
 #    - 0,3,5,4
+#    maxItemSize: Normal
 # Triad End
-    maxItemSize: Normal
     # whitelist: # Frontier
     #   tags: # Frontier
     #     - DrinkBottle # Frontier
@@ -457,8 +457,8 @@
 #    grid:
 #    - 0,0,5,1
 #    - 0,3,5,4
+#    maxItemSize: Normal
 # Triad End
-    maxItemSize: Normal
     # whitelist: # Frontier
     #   tags: # Frontier
     #     - ChemDispensable # Frontier
